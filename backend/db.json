@@ -9,7 +9,7 @@
     },
     {
       "id": 1755042790674,
-      "votes": -1,
+      "votes": 1,
       "userName": "Testt",
       "title": "Teaeradsad",
       "body": "Teasdadasda"
@@ -19,7 +19,7 @@
       "userName": "Maximilian Schwarzmüller",
       "title": "Do yourself a favor and learn React!",
       "body": "React is an amazing JavaScript library!\n\nDespite all it's shortcomings.",
-      "votes": 0
+      "votes": 2
     },
     {
       "id": 2,
